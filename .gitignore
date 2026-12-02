@@ -1,0 +1,25 @@
+
+# Dataset
+data/202609-divvy-tripdata/*.csv
+
+# IntelliJ IDEA
+.idea/
+**/.idea/
+
+# Maven build output
+**/target/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS and Windows
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+
+# Environment files
+.env

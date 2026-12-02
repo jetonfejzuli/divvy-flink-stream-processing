@@ -1,0 +1,2 @@
+pandas
+kafka-python==2.3.3
