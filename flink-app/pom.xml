@@ -15,7 +15,7 @@
         <maven.compiler.release>17</maven.compiler.release>
         <flink.version>2.3.0</flink.version>
         <!-- Connectors are versioned separately: <connector version>-<Flink version it targets> -->
-        <flink.kafka.connector.version>5.0.0-2.2</flink.kafka.connector.version>
+        <flink.kafka.connector.version>5.1.0-2.3</flink.kafka.connector.version>
         <log4j.version>2.25.3</log4j.version>
         <main.class>mk.ukim.finki.rnmp.divvy.DivvyApp</main.class>
         <!-- Flink core is "provided": the Flink cluster already has it, so it is not packed into the jar -->
